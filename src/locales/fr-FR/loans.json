@@ -309,5 +309,27 @@
     "principal": "Capital",
     "interest": "Intérêts",
     "period": "Période {{number}}"
+  },
+  "guarantor": {
+    "title": "Créer un garant",
+    "existingClient": "Client existant",
+    "relationship": "Relation",
+    "selectRelationship": "Sélectionnez la relation",
+    "name": "Nom",
+    "searchClient": "Saisissez au moins 2 lettres du nom du client",
+    "account": "Compte d’épargne",
+    "selectAccount": "Sélectionnez le compte",
+    "amount": "Montant",
+    "firstname": "Prénom",
+    "lastname": "Nom de famille",
+    "dob": "Date de naissance",
+    "addressLine1": "Adresse (ligne 1)",
+    "addressLine2": "Adresse (ligne 2)",
+    "city": "Ville",
+    "zip": "Code postal",
+    "mobileNumber": "Numéro de portable",
+    "housePhoneNumber": "Téléphone fixe",
+    "loadFailed": "Impossible de charger le formulaire du garant. Veuillez réessayer.",
+    "saveFailed": "Impossible d’ajouter le garant. Veuillez réessayer."
   }
 }

@@ -309,5 +309,27 @@
     "principal": "Principal",
     "interest": "Interest",
     "period": "Period {{number}}"
+  },
+  "guarantor": {
+    "title": "Create Guarantor",
+    "existingClient": "Existing client",
+    "relationship": "Relationship",
+    "selectRelationship": "Select relationship",
+    "name": "Name",
+    "searchClient": "Type at least 2 letters of the client name",
+    "account": "Savings account",
+    "selectAccount": "Select account",
+    "amount": "Amount",
+    "firstname": "First name",
+    "lastname": "Last name",
+    "dob": "Date of birth",
+    "addressLine1": "Address line 1",
+    "addressLine2": "Address line 2",
+    "city": "City",
+    "zip": "Postal code",
+    "mobileNumber": "Mobile number",
+    "housePhoneNumber": "Residence phone",
+    "loadFailed": "Could not load the guarantor form. Please try again.",
+    "saveFailed": "Could not add the guarantor. Please try again."
   }
 }

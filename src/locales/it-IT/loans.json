@@ -309,5 +309,27 @@
     "principal": "Capitale",
     "interest": "Interessi",
     "period": "Periodo {{number}}"
+  },
+  "guarantor": {
+    "title": "Crea garante",
+    "existingClient": "Cliente esistente",
+    "relationship": "Relazione",
+    "selectRelationship": "Seleziona la relazione",
+    "name": "Nome",
+    "searchClient": "Digita almeno 2 lettere del nome del cliente",
+    "account": "Conto di risparmio",
+    "selectAccount": "Seleziona il conto",
+    "amount": "Importo",
+    "firstname": "Nome di battesimo",
+    "lastname": "Cognome",
+    "dob": "Data di nascita",
+    "addressLine1": "Indirizzo (riga 1)",
+    "addressLine2": "Indirizzo (riga 2)",
+    "city": "Città",
+    "zip": "Codice postale",
+    "mobileNumber": "Cellulare",
+    "housePhoneNumber": "Telefono fisso",
+    "loadFailed": "Impossibile caricare il modulo del garante. Riprova.",
+    "saveFailed": "Impossibile aggiungere il garante. Riprova."
   }
 }
